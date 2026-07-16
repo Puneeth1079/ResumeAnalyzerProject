@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #0F172A; /* bg-primary */
+    --foreground: #F8FAFC; /* text-primary */
+  }
+
+  body {
+    @apply bg-[var(--background)] text-[var(--foreground)] font-display antialiased selection:bg-primary selection:text-white;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-white/5 border border-white/10 backdrop-blur-xl rounded-2xl shadow-xl;
+  }
+  
+  .surface-card {
+    @apply bg-surface rounded-2xl border border-surface-border shadow-xl backdrop-blur-sm;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+  }
+}
